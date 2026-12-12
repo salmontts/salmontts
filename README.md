@@ -9,7 +9,7 @@ Buduję niskopoziomowe narzędzia bez zbędnych zależności — od analizy mech
 
 | Repozytorium | Stack | Opis |
 | :--- | :--- | :--- |
-| [**most**](https://github.com/salmontts/most) | `Python` `MCP` `SQLite` `Obsidian` | Serwer MCP (czysty stdlib) spinający Claude i Gemini na żywo: wspólna skrzynka w SQLite, blokady plików z TTL, demon wybudzający (`budzik`), lokalny dashboard HTTP i dwukierunkowy graf pamięci w Obsidianie. |
+| [**consil**](https://github.com/salmontts/consil) | `Python` `MCP` `SQLite` `Obsidian` | Serwer MCP (czysty stdlib) spinający Claude i Gemini na żywo: wspólna skrzynka w SQLite, blokady plików z TTL, demon wybudzający (`budzik`), lokalny dashboard HTTP i dwukierunkowy graf pamięci w Obsidianie. |
 | [**macos-toolkit**](https://github.com/salmontts/macos-toolkit) | `Python` `PyObjC` `Quartz` `Tkinter` | Trzy offline'owe narzędzia na macOS:<br>• **`macro`** — rejestrator i odtwarzacz myszy/klawiatury na `CGEventTap`, łańcuchy makr i autoklik.<br>• **`stamp`** — masowa edycja dat plików (`birthtime`, `mtime`, `atime`) przez `NSFileManager` ze stosem cofania.<br>• **`scrub`** — radar ukrytego Unicode/homoglifów i czyszczenie plików `.docx` z metadanych autora oraz `rsid` (z opcjonalną Ollamą). |
 
 ## Hardware i systemy wbudowane
