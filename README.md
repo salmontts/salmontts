@@ -5,11 +5,13 @@ Buduję niskopoziomowe narzędzia bez zbędnych zależności — od analizy mech
 
 ---
 
-## Infrastruktura wieloagentowa i narzędzia macOS
+## Narzędzia AI, infrastruktura wieloagentowa i macOS
 
 | Repozytorium | Stack | Opis |
 | :--- | :--- | :--- |
+| [**comes**](https://github.com/salmontts/comes) | `Rust` `SQLite` `Ollama` `MCP` | Lokalny orkiestrator wielu modeli AI z bitemporalną pamięcią grafową (*alfa, faza testów*): przełączanie modeli w rozmowie, narada `/council`, pojedynek łatek `/arena`, narzędzia wykuwane przez model w piaskownicy Seatbelt (ToolForge) i **Privacy Veil**, który maskuje sekrety, maile i ścieżki, zanim cokolwiek trafi do chmury. |
 | [**consil**](https://github.com/salmontts/consil) | `Python` `MCP` `SQLite` `Obsidian` | Serwer MCP (czysty stdlib) spinający Claude i Gemini na żywo: wspólna skrzynka w SQLite, blokady plików z TTL, demon wybudzający (`budzik`), lokalny dashboard HTTP i dwukierunkowy graf pamięci w Obsidianie. |
+| [**screen-hud**](https://github.com/salmontts/screen-hud) | `Rust` `egui` `tokio` `Ollama` | Natywny HUD dla programisty: skrót `⌃⌥E` robi zrzut ekranu prosto do RAM-u, wysyła go do modelu z obsługą obrazu (lokalna Ollama albo API zgodne z OpenAI) i strumieniuje krótkie wyjaśnienie do przezroczystej nakładki, nie zabierając fokusu z edytora. |
 | [**macos-toolkit**](https://github.com/salmontts/macos-toolkit) | `Python` `PyObjC` `Quartz` `Tkinter` | Trzy offline'owe narzędzia na macOS:<br>• **`macro`** — rejestrator i odtwarzacz myszy/klawiatury na `CGEventTap`, łańcuchy makr i autoklik.<br>• **`stamp`** — masowa edycja dat plików (`birthtime`, `mtime`, `atime`) przez `NSFileManager` ze stosem cofania.<br>• **`scrub`** — radar ukrytego Unicode/homoglifów i czyszczenie plików `.docx` z metadanych autora oraz `rsid` (z opcjonalną Ollamą). |
 
 ## Hardware i systemy wbudowane
